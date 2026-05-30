@@ -1,9 +1,3 @@
-# Pedidos Veloz
-
-## Descrição
-
-Projeto acadêmico desenvolvido para demonstrar práticas modernas de DevOps utilizando microsserviços, Docker, Kubernetes, CI/CD, observabilidade e infraestrutura como código.
-
 ## Arquitetura
 
 Serviços:
